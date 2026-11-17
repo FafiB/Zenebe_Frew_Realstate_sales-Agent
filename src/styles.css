@@ -2611,11 +2611,16 @@ h1, h2, h3, .property-title, .project-tile-title, .guide-card h3 {
   width: auto; /* Allow auto width scaling to keep structural proportions */
   height: 52px; /* Fixed height for consistent vertical header tracking */
   flex: 0 0 auto;
-  padding: 4px; 
-  border: 1px solid #1e293b; 
+  padding: 4px;
+  border: 1px solid var(--line);
   border-radius: 9px;
-  background: #0f172a; 
+  background: var(--paper);
   object-fit: contain;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+:root[data-theme="dark"] .brand-logo {
+  background: #0f172a;
+  border-color: #1e293b;
   box-shadow: 0 4px 12px #21145712;
 }
 
