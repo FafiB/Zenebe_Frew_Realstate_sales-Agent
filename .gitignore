@@ -10,3 +10,4 @@ backend/media/
 backend/staticfiles/
 .qodo/
 *.zip
+.andromity/
