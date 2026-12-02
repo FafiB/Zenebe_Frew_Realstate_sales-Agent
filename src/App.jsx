@@ -693,7 +693,7 @@ function PublicSite() {
   const heroImage = heroHome.image_url || fallbackHomes[0].image_url;
   const heroVideo = heroHome.video_url || "";
   const [heroMuted, setHeroMuted] = useState(true);
-  const [darkMode, setDarkMode] = useState(() => localStorage.getItem("site-theme") !== "light");
+  const [darkMode, setDarkMode] = useState(() => localStorage.getItem("site-theme") === "dark");
   const [compareIds, setCompareIds] = useState([]);
   const compareHomes = compareIds
     .map((id) => homes.find((home) => home.id === id))

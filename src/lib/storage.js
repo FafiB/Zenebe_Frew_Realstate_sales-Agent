@@ -42,6 +42,6 @@ export const storage = {
   readLanguage: () => (readString(STORAGE_KEYS.LANGUAGE, "en") === "am" ? "am" : "en"),
   writeLanguage: (language) => write(STORAGE_KEYS.LANGUAGE, language),
 
-  readTheme: () => (readString(STORAGE_KEYS.THEME, "dark") === "light" ? "light" : "dark"),
+  readTheme: () => (readString(STORAGE_KEYS.THEME, "light") === "dark" ? "dark" : "light"),
   writeTheme: (theme) => write(STORAGE_KEYS.THEME, theme),
 };
