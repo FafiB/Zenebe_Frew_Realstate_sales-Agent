@@ -4426,3 +4426,223 @@ h1, h2, h3, .property-title, .project-tile-title, .guide-card h3 {
     animation: none;
   }
 }
+
+/* Final placement and legibility correction */
+:root:not([data-theme="dark"]) body {
+  font-size: 16px;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(113, 88, 202, .09), transparent 28rem),
+    radial-gradient(circle at 88% 25%, rgba(190, 178, 244, .15), transparent 30rem),
+    radial-gradient(circle at 45% 72%, rgba(93, 67, 178, .055), transparent 34rem),
+    linear-gradient(135deg, #fdfcf9 0%, #f8f6fc 48%, #fbfaf6 100%);
+  background-size: 150% 150%, 170% 170%, 150% 150%, 100% 100%;
+  animation: commercial-canvas 20s ease-in-out infinite alternate;
+}
+
+:root:not([data-theme="dark"]) main {
+  background: transparent;
+}
+
+:root:not([data-theme="dark"]) .hero {
+  margin: 0;
+  overflow: visible;
+}
+
+:root:not([data-theme="dark"]) .hero-image {
+  border-radius: 0 0 14px 14px;
+}
+
+:root:not([data-theme="dark"]) .search-panel {
+  position: absolute;
+  left: 50%;
+  bottom: -42px;
+  width: min(1120px, 84%);
+  min-height: 112px;
+  grid-template-columns: 1.28fr .95fr .72fr .78fr .78fr auto;
+  align-items: center;
+  transform: translateX(-50%);
+  padding: 14px;
+  overflow: visible;
+  border: 1px solid rgba(77, 53, 170, .16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .98);
+  box-shadow: 0 24px 54px rgba(44, 35, 113, .18);
+  backdrop-filter: blur(16px);
+}
+
+:root:not([data-theme="dark"]) .search-panel label {
+  min-height: 82px;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: 1px solid #ebe7f3;
+  border-radius: 9px;
+  background: #fff;
+}
+
+:root:not([data-theme="dark"]) .search-panel label > span:first-child {
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+:root:not([data-theme="dark"]) .search-panel input,
+:root:not([data-theme="dark"]) .search-panel select {
+  min-height: 36px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+:root:not([data-theme="dark"]) .search-submit {
+  min-width: 150px;
+  min-height: 82px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+:root:not([data-theme="dark"]) .stats-band {
+  max-width: 1270px;
+  margin: 0 auto;
+  padding-top: 82px;
+  padding-bottom: 22px;
+}
+
+:root:not([data-theme="dark"]) .stats-band + .listings-section {
+  padding-top: 24px;
+}
+
+:root:not([data-theme="dark"]) .section-intro,
+:root:not([data-theme="dark"]) .property-description,
+:root:not([data-theme="dark"]) .guide-card p,
+:root:not([data-theme="dark"]) .faq-list details p,
+:root:not([data-theme="dark"]) .manifesto-copy > p:not(.eyebrow) {
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+:root:not([data-theme="dark"]) .property-title {
+  font-size: 26px;
+  line-height: 1.05;
+}
+
+:root:not([data-theme="dark"]) .property-price {
+  max-width: 48%;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+:root:not([data-theme="dark"]) .property-location,
+:root:not([data-theme="dark"]) .property-specs,
+:root:not([data-theme="dark"]) .property-card-link,
+:root:not([data-theme="dark"]) .status-pill,
+:root:not([data-theme="dark"]) .type-pill,
+:root:not([data-theme="dark"]) .property-down-payment {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+:root:not([data-theme="dark"]) .property-description {
+  min-height: 52px;
+  -webkit-line-clamp: 3;
+}
+
+:root:not([data-theme="dark"]) .property-grid .property-info {
+  min-height: 250px;
+  padding: 20px;
+}
+
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .hero-kicker,
+:root:not([data-theme="dark"]) .footer-column h2 {
+  font-size: 11px;
+}
+
+:root:not([data-theme="dark"]) .property-card,
+:root:not([data-theme="dark"]) .guide-card,
+:root:not([data-theme="dark"]) .area-card,
+:root:not([data-theme="dark"]) .project-tile {
+  border-radius: 12px;
+}
+
+:root:not([data-theme="dark"]) .property-card:hover,
+:root:not([data-theme="dark"]) .guide-card:hover,
+:root:not([data-theme="dark"]) .area-card:hover,
+:root:not([data-theme="dark"]) .project-tile:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 48px rgba(43, 34, 111, .16);
+}
+
+@media (max-width: 850px) {
+  :root:not([data-theme="dark"]) .hero { overflow: visible; }
+  :root:not([data-theme="dark"]) .search-panel {
+    bottom: -96px;
+    width: 86%;
+    min-height: 178px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  :root:not([data-theme="dark"]) .search-panel label {
+    min-height: 74px;
+  }
+  :root:not([data-theme="dark"]) .search-submit {
+    grid-column: 1 / -1;
+    min-height: 54px;
+  }
+  :root:not([data-theme="dark"]) .stats-band {
+    padding-top: 132px;
+  }
+}
+
+@media (max-width: 620px) {
+  :root:not([data-theme="dark"]) body { font-size: 15px; }
+  :root:not([data-theme="dark"]) .hero {
+    height: max(650px, 92svh);
+  }
+  :root:not([data-theme="dark"]) .search-panel {
+    bottom: -94px;
+    width: 90%;
+    min-height: 156px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 10px;
+  }
+  :root:not([data-theme="dark"]) .search-panel label {
+    min-height: 74px;
+  }
+  :root:not([data-theme="dark"]) .search-panel .search-location {
+    display: flex;
+  }
+  :root:not([data-theme="dark"]) .search-panel .search-type,
+  :root:not([data-theme="dark"]) .search-panel .search-bedrooms,
+  :root:not([data-theme="dark"]) .search-panel .search-budget,
+  :root:not([data-theme="dark"]) .search-panel .search-status {
+    display: none;
+  }
+  :root:not([data-theme="dark"]) .search-panel input {
+    font-size: 15px;
+  }
+  :root:not([data-theme="dark"]) .search-submit {
+    grid-column: auto;
+    min-width: 56px;
+    min-height: 74px;
+  }
+  :root:not([data-theme="dark"]) .stats-band {
+    padding-top: 132px;
+  }
+  :root:not([data-theme="dark"]) .stats-band + .listings-section {
+    padding-top: 18px;
+  }
+  :root:not([data-theme="dark"]) .property-title {
+    font-size: 24px;
+  }
+  :root:not([data-theme="dark"]) .property-location,
+  :root:not([data-theme="dark"]) .property-description,
+  :root:not([data-theme="dark"]) .property-specs,
+  :root:not([data-theme="dark"]) .property-card-link {
+    font-size: 13px;
+  }
+  :root:not([data-theme="dark"]) .section-intro {
+    max-width: 340px;
+    font-size: 14px;
+  }
+}
