@@ -4793,3 +4793,288 @@ h1, h2, h3, .property-title, .project-tile-title, .guide-card h3 {
 :root:not([data-theme="dark"]) .save-button.is-saved {
   color: #a34278;
 }
+
+/* Final, clean commercial typography and button system */
+:root:not([data-theme="dark"]) {
+  --brand-plum: #5141a6;
+  --brand-plum-deep: #21195f;
+  --brand-plum-soft: #8174c5;
+  --brand-ivory: #fbfaf7;
+  --brand-ink: #29264f;
+  --brand-copy: #66647a;
+  --brand-line: #e7e3ef;
+}
+
+:root:not([data-theme="dark"]) body,
+:root:not([data-theme="dark"]) button,
+:root:not([data-theme="dark"]) input,
+:root:not([data-theme="dark"]) select,
+:root:not([data-theme="dark"]) textarea,
+:root:not([data-theme="dark"]) a {
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  letter-spacing: 0;
+}
+
+:root[lang="am"] body,
+:root[lang="am"] button,
+:root[lang="am"] input,
+:root[lang="am"] select,
+:root[lang="am"] textarea,
+:root[lang="am"] a {
+  font-family: "Noto Sans Ethiopic", "DM Sans", sans-serif;
+}
+
+:root:not([data-theme="dark"]) :is(h1, h2, h3, .hero h1, .property-title, .project-tile-title, .guide-card h3, .faq-heading h2, .manifesto-copy h2, .quote-band blockquote) {
+  font-family: "Cormorant Garamond", "Noto Serif Ethiopic", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--brand-ink);
+}
+
+:root[lang="am"] :is(h1, h2, h3, .hero h1, .property-title, .project-tile-title, .guide-card h3, .faq-heading h2, .manifesto-copy h2, .quote-band blockquote) {
+  font-family: "Noto Serif Ethiopic", "Cormorant Garamond", serif;
+  line-height: 1.42;
+}
+
+:root:not([data-theme="dark"]) .brand-name,
+:root:not([data-theme="dark"]) .site-header nav,
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .hero-kicker,
+:root:not([data-theme="dark"]) .search-panel label > span:first-child,
+:root:not([data-theme="dark"]) .listing-controls,
+:root:not([data-theme="dark"]) .footer-column h2 {
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  letter-spacing: .55px;
+}
+
+:root:not([data-theme="dark"]) .brand-name {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+:root:not([data-theme="dark"]) .site-header nav {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+:root:not([data-theme="dark"]) .hero h1 {
+  font-size: clamp(76px, 7vw, 102px);
+  line-height: .9;
+}
+
+:root:not([data-theme="dark"]) .hero-content > p,
+:root:not([data-theme="dark"]) .section-intro,
+:root:not([data-theme="dark"]) .property-description,
+:root:not([data-theme="dark"]) .guide-card p,
+:root:not([data-theme="dark"]) .faq-list details p,
+:root:not([data-theme="dark"]) .manifesto-copy > p:not(.eyebrow),
+:root:not([data-theme="dark"]) .footer-about > p,
+:root:not([data-theme="dark"]) .contact-copy > p:not(.eyebrow) {
+  color: var(--brand-copy);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+:root:not([data-theme="dark"]) .hero-content > p,
+:root:not([data-theme="dark"]) .contact-copy > p:not(.eyebrow) {
+  color: rgba(255, 255, 255, .88);
+}
+
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .hero-kicker {
+  font-size: 11px;
+  font-weight: 800;
+}
+
+:root:not([data-theme="dark"]) h2,
+:root:not([data-theme="dark"]) .section-heading h2,
+:root:not([data-theme="dark"]) .sold-page h1,
+:root:not([data-theme="dark"]) .faq-heading h2,
+:root:not([data-theme="dark"]) .manifesto-copy h2 {
+  font-size: clamp(42px, 4.3vw, 58px);
+  line-height: 1.02;
+}
+
+:root:not([data-theme="dark"]) .property-title {
+  font-size: 27px;
+  line-height: 1.08;
+  white-space: normal;
+}
+
+:root:not([data-theme="dark"]) .property-location,
+:root:not([data-theme="dark"]) .property-specs,
+:root:not([data-theme="dark"]) .property-card-link,
+:root:not([data-theme="dark"]) .status-pill,
+:root:not([data-theme="dark"]) .type-pill,
+:root:not([data-theme="dark"]) .property-down-payment,
+:root:not([data-theme="dark"]) .stat-card span,
+:root:not([data-theme="dark"]) .sort-control select,
+:root:not([data-theme="dark"]) .saved-filter {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+:root:not([data-theme="dark"]) .property-description {
+  font-size: 14px;
+  min-height: 48px;
+  -webkit-line-clamp: 3;
+}
+
+:root:not([data-theme="dark"]) .property-price {
+  max-width: 48%;
+  border: 0;
+  border-radius: 8px;
+  background: #f1eefb;
+  color: var(--brand-plum-deep);
+  font-size: 15px;
+  font-weight: 800;
+  text-align: right;
+  box-shadow: none;
+}
+
+:root:not([data-theme="dark"]) .property-down-payment {
+  border: 0;
+  background: #edf6f1;
+  color: #397156;
+  font-weight: 800;
+}
+
+:root:not([data-theme="dark"]) .property-card-link,
+:root:not([data-theme="dark"]) .text-link,
+:root:not([data-theme="dark"]) .guide-number,
+:root:not([data-theme="dark"]) .table-home-link,
+:root:not([data-theme="dark"]) .area-card-copy strong {
+  color: var(--brand-plum);
+}
+
+:root:not([data-theme="dark"]) .button,
+:root:not([data-theme="dark"]) .search-submit,
+:root:not([data-theme="dark"]) .nav-call,
+:root:not([data-theme="dark"]) .nav-contact,
+:root:not([data-theme="dark"]) .mobile-header-call,
+:root:not([data-theme="dark"]) .button-dark,
+:root:not([data-theme="dark"]) .contact-primary-action,
+:root:not([data-theme="dark"]) .direct-contact-button {
+  min-height: 52px;
+  border-radius: 9px;
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+}
+
+:root:not([data-theme="dark"]) .button-blue,
+:root:not([data-theme="dark"]) .nav-call,
+:root:not([data-theme="dark"]) .nav-contact,
+:root:not([data-theme="dark"]) .search-submit,
+:root:not([data-theme="dark"]) .mobile-header-call,
+:root:not([data-theme="dark"]) .button-dark,
+:root:not([data-theme="dark"]) .contact-primary-action {
+  border: 1px solid rgba(255, 255, 255, .24);
+  background: linear-gradient(135deg, #6655b9, #4b3b9d);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(81, 65, 166, .24);
+}
+
+:root:not([data-theme="dark"]) .button-blue:hover,
+:root:not([data-theme="dark"]) .nav-call:hover,
+:root:not([data-theme="dark"]) .nav-contact:hover,
+:root:not([data-theme="dark"]) .search-submit:hover,
+:root:not([data-theme="dark"]) .mobile-header-call:hover,
+:root:not([data-theme="dark"]) .button-dark:hover,
+:root:not([data-theme="dark"]) .contact-primary-action:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #7465c5, #5141a6);
+  color: #fff;
+  box-shadow: 0 16px 34px rgba(81, 65, 166, .32);
+}
+
+:root:not([data-theme="dark"]) .button-outline,
+:root:not([data-theme="dark"]) .button-light,
+:root:not([data-theme="dark"]) .hero-outline,
+:root:not([data-theme="dark"]) .saved-filter,
+:root:not([data-theme="dark"]) .language-toggle,
+:root:not([data-theme="dark"]) .theme-toggle {
+  border: 1px solid #cbc5e9;
+  background: rgba(255, 255, 255, .96);
+  color: var(--brand-plum);
+}
+
+:root:not([data-theme="dark"]) .hero-outline {
+  border-color: rgba(255, 255, 255, .58);
+  background: rgba(33, 25, 95, .38);
+  color: #fff;
+}
+
+:root:not([data-theme="dark"]) .button-outline:hover,
+:root:not([data-theme="dark"]) .button-light:hover,
+:root:not([data-theme="dark"]) .saved-filter:hover,
+:root:not([data-theme="dark"]) .saved-filter.is-active,
+:root:not([data-theme="dark"]) .language-toggle:hover,
+:root:not([data-theme="dark"]) .theme-toggle:hover {
+  border-color: #8174c5;
+  background: #efecfb;
+  color: var(--brand-plum-deep);
+}
+
+:root:not([data-theme="dark"]) .status-pill {
+  background: linear-gradient(135deg, #21195f, #5141a6);
+  color: #fff;
+  font-weight: 800;
+}
+
+:root:not([data-theme="dark"]) .type-pill {
+  background: #efecfb;
+  color: var(--brand-plum);
+  font-weight: 800;
+}
+
+:root:not([data-theme="dark"]) .contact-card {
+  color: var(--brand-ink);
+}
+
+:root:not([data-theme="dark"]) .contact-card-heading strong,
+:root:not([data-theme="dark"]) .contact-channel strong,
+:root:not([data-theme="dark"]) .contact-card-heading small,
+:root:not([data-theme="dark"]) .contact-channel small,
+:root:not([data-theme="dark"]) .contact-card-note,
+:root:not([data-theme="dark"]) .direct-contact-heading,
+:root:not([data-theme="dark"]) .direct-contact-button,
+:root:not([data-theme="dark"]) .inquiry-form label,
+:root:not([data-theme="dark"]) .inquiry-form input,
+:root:not([data-theme="dark"]) .inquiry-form textarea {
+  color: var(--brand-ink);
+}
+
+:root:not([data-theme="dark"]) .footer-column > a,
+:root:not([data-theme="dark"]) .footer-column > button,
+:root:not([data-theme="dark"]) .footer-column > span,
+:root:not([data-theme="dark"]) .footer-about > p,
+:root:not([data-theme="dark"]) .footer-bottom {
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+@media (max-width: 620px) {
+  :root:not([data-theme="dark"]) .brand-name { font-size: 10px; }
+  :root:not([data-theme="dark"]) .hero h1 { font-size: clamp(50px, 13vw, 64px); line-height: .94; }
+  :root:not([data-theme="dark"]) .hero-content > p { font-size: 14px; }
+  :root:not([data-theme="dark"]) .button,
+  :root:not([data-theme="dark"]) .mobile-header-call { min-height: 48px; font-size: 13px; }
+  :root:not([data-theme="dark"]) h2,
+  :root:not([data-theme="dark"]) .section-heading h2,
+  :root:not([data-theme="dark"]) .sold-page h1,
+  :root:not([data-theme="dark"]) .faq-heading h2 { font-size: 38px; }
+  :root:not([data-theme="dark"]) .property-title { font-size: 24px; }
+  :root:not([data-theme="dark"]) .property-location,
+  :root:not([data-theme="dark"]) .property-description,
+  :root:not([data-theme="dark"]) .property-specs,
+  :root:not([data-theme="dark"]) .property-card-link,
+  :root:not([data-theme="dark"]) .property-down-payment { font-size: 13px; }
+  :root:not([data-theme="dark"]) .property-price { font-size: 14px; }
+  :root:not([data-theme="dark"]) .footer-column > a,
+  :root:not([data-theme="dark"]) .footer-column > button,
+  :root:not([data-theme="dark"]) .footer-column > span { font-size: 12px; }
+}
