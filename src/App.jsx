@@ -822,7 +822,12 @@ function PublicSite() {
   }, [homes.length, soldPage]);
 
   useEffect(() => {
-    if (!supabase) return undefined;
+    if (!supabase) {
+      if (import.meta.env.DEV) {
+        setApiNotice("Live database is not configured: add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to .env.local.");
+      }
+      return undefined;
+    }
     let active = true;
     let query = supabase.from("properties").select("*")
       .in("status", soldPage ? ["Sold"] : ["For sale", "Under contract"])

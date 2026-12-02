@@ -4646,3 +4646,150 @@ h1, h2, h3, .property-title, .project-tile-title, .guide-card h3 {
     font-size: 14px;
   }
 }
+
+/* Unified commercial type and button colors */
+:root:not([data-theme="dark"]) {
+  --commercial-violet: #5140b4;
+  --commercial-violet-dark: #211866;
+  --commercial-lilac: #ddd7fa;
+  --commercial-gold: #d2b16c;
+  --commercial-ink: #27234f;
+}
+
+:root:not([data-theme="dark"]) :is(p, small, li, td, th, label, input, select, textarea, .section-intro, .property-location, .property-description, .property-specs, .guide-card p, .faq-list details p) {
+  color: #625f73;
+}
+
+:root:not([data-theme="dark"]) :is(h1, h2, h3, .property-title, .project-tile-title, .guide-card h3, .faq-heading h2, .manifesto-copy h2) {
+  color: var(--commercial-ink);
+}
+
+:root:not([data-theme="dark"]) .eyebrow,
+:root:not([data-theme="dark"]) .hero-kicker,
+:root:not([data-theme="dark"]) .search-panel label > span:first-child,
+:root:not([data-theme="dark"]) .stat-card span,
+:root:not([data-theme="dark"]) .footer-column h2 {
+  color: #6a5cad;
+}
+
+:root:not([data-theme="dark"]) .property-price,
+:root:not([data-theme="dark"]) .property-down-payment,
+:root:not([data-theme="dark"]) .property-card-link,
+:root:not([data-theme="dark"]) .text-link,
+:root:not([data-theme="dark"]) .table-home-link,
+:root:not([data-theme="dark"]) .area-card-copy strong,
+:root:not([data-theme="dark"]) .guide-number {
+  color: var(--commercial-violet);
+}
+
+:root:not([data-theme="dark"]) .property-card,
+:root:not([data-theme="dark"]) .guide-card,
+:root:not([data-theme="dark"]) .faq-panel,
+:root:not([data-theme="dark"]) .inventory-section,
+:root:not([data-theme="dark"]) .inquiry-modal {
+  color: var(--commercial-ink);
+}
+
+:root:not([data-theme="dark"]) .button-blue,
+:root:not([data-theme="dark"]) .nav-call,
+:root:not([data-theme="dark"]) .nav-contact,
+:root:not([data-theme="dark"]) .search-submit,
+:root:not([data-theme="dark"]) .button-dark,
+:root:not([data-theme="dark"]) .mobile-header-call {
+  border: 1px solid rgba(255, 255, 255, .25);
+  background: linear-gradient(135deg, #6251c0, #4335a2);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(81, 64, 180, .28);
+}
+
+:root:not([data-theme="dark"]) .button-blue:hover,
+:root:not([data-theme="dark"]) .nav-call:hover,
+:root:not([data-theme="dark"]) .nav-contact:hover,
+:root:not([data-theme="dark"]) .search-submit:hover,
+:root:not([data-theme="dark"]) .button-dark:hover,
+:root:not([data-theme="dark"]) .mobile-header-call:hover {
+  background: linear-gradient(135deg, #7868cb, #5140b4);
+  color: #fff;
+  box-shadow: 0 16px 34px rgba(81, 64, 180, .34);
+}
+
+:root:not([data-theme="dark"]) .hero-outline,
+:root:not([data-theme="dark"]) .button-outline,
+:root:not([data-theme="dark"]) .button-light,
+:root:not([data-theme="dark"]) .saved-filter,
+:root:not([data-theme="dark"]) .language-toggle,
+:root:not([data-theme="dark"]) .theme-toggle {
+  border: 1px solid #c8c1e8;
+  background: rgba(255, 255, 255, .94);
+  color: var(--commercial-violet);
+}
+
+:root:not([data-theme="dark"]) .hero-outline {
+  border-color: rgba(255, 255, 255, .58);
+  background: rgba(32, 24, 102, .38);
+  color: #fff;
+}
+
+:root:not([data-theme="dark"]) .button-outline:hover,
+:root:not([data-theme="dark"]) .button-light:hover,
+:root:not([data-theme="dark"]) .saved-filter:hover,
+:root:not([data-theme="dark"]) .saved-filter.is-active,
+:root:not([data-theme="dark"]) .language-toggle:hover,
+:root:not([data-theme="dark"]) .theme-toggle:hover {
+  border-color: #8172c7;
+  background: #eeebfa;
+  color: var(--commercial-violet-dark);
+}
+
+:root:not([data-theme="dark"]) .contact-primary-action {
+  border: 1px solid rgba(255, 255, 255, .34);
+  background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(221,215,250,.12));
+  color: #fff;
+}
+
+:root:not([data-theme="dark"]) .contact-primary-action strong,
+:root:not([data-theme="dark"]) .contact-primary-action small {
+  color: #fff;
+}
+
+:root:not([data-theme="dark"]) .contact-card {
+  color: var(--commercial-ink);
+}
+
+:root:not([data-theme="dark"]) .contact-card-heading strong,
+:root:not([data-theme="dark"]) .contact-channel strong,
+:root:not([data-theme="dark"]) .contact-card-heading small,
+:root:not([data-theme="dark"]) .contact-channel small,
+:root:not([data-theme="dark"]) .contact-card-note {
+  color: var(--commercial-ink);
+}
+
+:root:not([data-theme="dark"]) .contact-channel {
+  border-color: rgba(81, 64, 180, .14);
+  background: rgba(255, 255, 255, .78);
+}
+
+:root:not([data-theme="dark"]) .direct-contact,
+:root:not([data-theme="dark"]) .direct-contact-button,
+:root:not([data-theme="dark"]) .inquiry-form input,
+:root:not([data-theme="dark"]) .inquiry-form textarea {
+  color: var(--commercial-ink);
+}
+
+:root:not([data-theme="dark"]) .status-pill {
+  background: linear-gradient(135deg, #211866, #5140b4);
+  color: #fff;
+}
+
+:root:not([data-theme="dark"]) .type-pill {
+  background: #eeebfb;
+  color: var(--commercial-violet);
+}
+
+:root:not([data-theme="dark"]) .save-button {
+  color: var(--commercial-violet);
+}
+
+:root:not([data-theme="dark"]) .save-button.is-saved {
+  color: #a34278;
+}
