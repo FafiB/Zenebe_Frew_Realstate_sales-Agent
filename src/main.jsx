@@ -5,6 +5,7 @@ import ReactDOMClient from "react-dom/client";
 import React from "react";
 import App from "./App.jsx";
 import "./styles.css";
+import "./visual-refresh.css";
 
 const createRoot = ReactDOMClient.createRoot || ReactDOMClient;
 

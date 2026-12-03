@@ -87,6 +87,103 @@
 .admin-login label:first-of-type { margin-top: 25px; }
 .admin-login .admin-primary-button { width: 100%; margin-top: 5px; }
 .admin-message .admin-secondary-button { margin-top: 20px; }
+
+.admin-app {
+  --admin-ink: #1c302a;
+  --admin-muted: #78827b;
+  --admin-line: #e4e3db;
+  --admin-green: #244b3e;
+  --admin-gold: #9c7848;
+  background:
+    radial-gradient(ellipse at 92% 2%, #e8e3d5 0, transparent 30rem),
+    #f7f6f1;
+  color: var(--admin-ink);
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+}
+.admin-brand { color: var(--admin-green); letter-spacing: .02em; }
+.admin-brand span { color: var(--admin-muted); }
+.admin-header h1,
+.admin-login h1,
+.admin-message h1,
+.admin-panel-heading h2 {
+  color: var(--admin-ink);
+  font-family: "Cormorant Garamond", "Noto Serif Ethiopic", Georgia, serif;
+  font-weight: 500;
+}
+.admin-header { margin-top: 38px; }
+.admin-eyebrow { color: var(--admin-gold); letter-spacing: .13em; }
+.admin-primary-button {
+  border-color: var(--admin-green);
+  border-radius: 7px;
+  background: var(--admin-green);
+}
+.admin-primary-button:hover { background: #19392f; }
+.admin-secondary-button,
+.admin-danger-button { border-radius: 7px; }
+.admin-tabs {
+  padding: 6px;
+  border-color: var(--admin-line);
+  border-radius: 9px;
+  background: #fffefa;
+  box-shadow: 0 6px 20px #26392d08;
+}
+.admin-tabs button { border-radius: 6px; }
+.admin-tabs button.is-active {
+  background: #e8eee8;
+  color: var(--admin-green);
+}
+.admin-tabs button span { background: #e8e9e2; }
+.admin-panel {
+  border-color: var(--admin-line);
+  border-radius: 10px;
+  background: #fffefa;
+  box-shadow: 0 8px 24px #26392d0a;
+}
+.admin-panel-heading h2 { color: var(--admin-ink); }
+.admin-panel-heading p,
+.admin-login > p:not(.admin-eyebrow),
+.admin-message > p:not(.admin-eyebrow) { color: var(--admin-muted); }
+.admin-form label,
+.admin-login label { color: #4d5e53; }
+.admin-form input,
+.admin-form select,
+.admin-form textarea,
+.admin-login input {
+  border-color: var(--admin-line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--admin-ink);
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+}
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus,
+.admin-login input:focus {
+  outline: 3px solid #244b3e20;
+  border-color: #668977;
+}
+.admin-checkbox input { accent-color: var(--admin-green); }
+.admin-property-row { border-color: #eeede7; }
+.admin-property-media-wrap { border-radius: 7px; }
+.admin-property-summary strong,
+.admin-inquiry-heading strong { color: var(--admin-ink); }
+.admin-inquiry { border-color: var(--admin-line); border-radius: 8px; }
+.admin-inquiry blockquote { border-color: #c4a878; color: #506157; }
+.admin-inline-link { color: var(--admin-green); }
+.admin-down-payment-preview {
+  border-color: #dce5d8;
+  border-radius: 6px;
+  background: #f1f5ee;
+  color: #42644c;
+}
+.admin-login,
+.admin-message {
+  border-color: var(--admin-line);
+  border-radius: 10px;
+  background: #fffefa;
+  box-shadow: 0 22px 65px #1e302719;
+}
+
 @media (max-width: 780px) {
   .admin-properties-layout { grid-template-columns: 1fr; }
   .admin-property-form { grid-row: 1; }
