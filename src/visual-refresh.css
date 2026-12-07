@@ -303,7 +303,7 @@ body {
   margin-bottom: 10px;
   color: var(--muted);
 }
-.stats-band-heading .eyebrow { margin: 0; color: var(--gold-dark); }
+.stats-band-heading .eyebrow { margin: 0; color: var(--accent-dark); }
 .stats-band-heading > span { font-size: 11px; }
 .stats-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -319,7 +319,7 @@ body {
 }
 .stat-card:last-child { border-right: 0; }
 .stat-card strong {
-  color: var(--ink);
+  color: var(--brand);
   font-family: var(--serif);
   font-size: 36px;
   font-weight: 500;
@@ -347,7 +347,7 @@ body {
 .section-heading { margin-bottom: 30px; }
 .eyebrow {
   margin-bottom: 10px;
-  color: var(--gold-dark);
+  color: var(--accent-dark);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 1.6px;
@@ -378,11 +378,13 @@ h2,
   color: var(--ink-soft);
   font-size: 12px;
   font-weight: 700;
+  transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease;
 }
+.saved-filter:hover { border-color: var(--brand); transform: translateY(-1px); }
 .saved-filter.is-active {
-  border-color: var(--blue);
-  background: var(--paper-soft);
-  color: var(--blue);
+  border-color: var(--brand);
+  background: var(--brand-pale);
+  color: var(--brand-dark);
 }
 .sort-control select {
   border-color: var(--line);
@@ -394,12 +396,12 @@ h2,
   border: 1px solid var(--line);
   border-radius: 11px;
   background: var(--paper);
-  box-shadow: 0 5px 20px #26392d0b;
+  box-shadow: 0 5px 20px color-mix(in srgb, var(--brand) 6%, transparent);
   transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease;
 }
 .property-card:hover {
-  border-color: #c8c1ad;
-  box-shadow: 0 16px 38px #26392d19;
+  border-color: color-mix(in srgb, var(--brand) 30%, var(--line));
+  box-shadow: 0 16px 38px color-mix(in srgb, var(--brand) 12%, transparent);
   transform: translateY(-5px);
 }
 .image-button { height: 250px; background: var(--paper-soft); }
@@ -408,28 +410,32 @@ h2,
 .property-card:hover .image-button img,
 .property-card:hover .property-card-media { transform: scale(1.045); }
 .status-pill {
-  border: 1px solid #ffffff80;
+  border: 1px solid rgba(255,255,255,.5);
   border-radius: 5px;
-  background: #fbfaf7ed;
-  color: var(--blue);
+  background: color-mix(in srgb, var(--paper) 93%, transparent);
+  color: var(--brand);
   font-size: 10px;
   font-weight: 800;
+  backdrop-filter: blur(8px);
 }
 .type-pill {
   border-radius: 5px;
-  background: #e8dfce;
-  color: #4a4336;
+  background: var(--brand-pale);
+  color: var(--brand-dark);
   font-size: 10px;
   font-weight: 800;
 }
 .save-button {
   top: 54px;
-  border: 1px solid #ffffffa6;
-  background: #fbfaf7ed;
+  border: 1px solid rgba(255,255,255,.65);
+  background: color-mix(in srgb, var(--paper) 93%, transparent);
   color: var(--ink-soft);
   transition: transform .2s ease, background .2s ease, color .2s ease;
+  backdrop-filter: blur(8px);
 }
-.save-button:hover { transform: scale(1.08); }
+.save-button:hover { transform: scale(1.08); color: var(--brand); }
+.save-button.is-saved { color: var(--error); }
+.save-button.is-saved svg { fill: var(--error); }
 .property-info {
   padding: 18px 18px 16px;
   background: var(--paper);
@@ -446,17 +452,19 @@ h2,
 .property-price {
   max-width: 48%;
   padding: 6px 8px;
-  border: 1px solid #e6dac4;
+  border: 1px solid var(--accent-light);
   border-radius: 5px;
-  background: #f5f0e6;
-  color: #72552d;
+  background: var(--accent-pale);
+  color: var(--accent-dark);
   font-size: 11px;
+  font-weight: 800;
 }
 .property-down-payment {
   border-radius: 5px;
-  background: #edf2eb;
-  color: #46634d;
+  background: var(--success-pale);
+  color: var(--success);
   font-size: 11px;
+  font-weight: 700;
 }
 .property-location {
   color: var(--muted);
@@ -464,7 +472,7 @@ h2,
   font-weight: 500;
 }
 .property-location svg,
-.property-specs svg { color: var(--gold-dark); }
+.property-specs svg { color: var(--accent-dark); }
 .property-description {
   min-height: 40px;
   color: var(--ink-soft);
@@ -483,7 +491,7 @@ h2,
 }
 .property-card-link {
   border-color: var(--line-soft);
-  color: var(--blue);
+  color: var(--brand);
   font-size: 12px;
   font-weight: 800;
 }
@@ -501,7 +509,7 @@ h2,
 .text-link,
 .guide-number,
 .table-home-link,
-.area-card-copy strong { color: var(--blue); }
+.area-card-copy strong { color: var(--brand); }
 
 .inventory-section {
   margin-top: 46px;
