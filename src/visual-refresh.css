@@ -165,14 +165,14 @@ body {
   margin: 0;
   overflow: visible;
   border-radius: 0;
-  background: #18382e;
+  background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 50%, #0d0a1a 100%);
 }
 .hero-image { background-position: center 54%; }
 .hero-image::before { display: none; }
 .hero-image::after {
   background:
-    linear-gradient(90deg, rgba(17, 40, 32, .86) 0%, rgba(21, 47, 37, .68) 42%, rgba(21, 47, 37, .14) 100%),
-    linear-gradient(0deg, rgba(16, 36, 29, .42), transparent 45%);
+    linear-gradient(90deg, rgba(13, 10, 26, .92) 0%, rgba(41, 0, 156, .72) 42%, rgba(41, 0, 156, .18) 100%),
+    linear-gradient(0deg, rgba(13, 10, 26, .55), transparent 50%);
 }
 .hero-content {
   top: clamp(76px, 11vh, 128px);
@@ -187,28 +187,28 @@ body {
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  color: #f1dfc2;
+  color: var(--accent-light);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
 }
-.hero-kicker span { background: var(--gold); }
+.hero-kicker span { background: var(--accent); }
 .hero h1 {
   margin: 28px 0 18px;
   font-size: clamp(62px, 7.4vw, 98px);
   font-weight: 500;
   line-height: .96;
   letter-spacing: -1.6px;
-  text-shadow: 0 3px 22px #10241b55;
+  text-shadow: 0 4px 28px color-mix(in srgb, var(--brand) 40%, transparent);
 }
 .hero h1 em,
 :root:not([data-theme="dark"]) h2 em,
 :root[data-theme="dark"] h2 em {
-  color: #e4c99d;
+  color: var(--accent-light);
 }
 .hero-content > p {
   max-width: 460px;
-  color: #f4f3ec;
+  color: rgba(255,255,255,.92);
   font-size: 16px;
   font-weight: 400;
   line-height: 1.75;
@@ -216,33 +216,35 @@ body {
 .hero-actions { gap: 12px; margin-top: 30px; }
 .hero-actions .button { min-height: 52px; padding-inline: 21px; }
 .hero-actions .button-blue {
-  border: 1px solid var(--gold);
-  background: var(--gold);
-  color: #20342c;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--brand-dark);
+  font-weight: 800;
 }
 .hero-actions .button-blue:hover {
-  background: #e0bd88;
-  color: #20342c;
+  background: var(--accent-light);
+  color: var(--brand-dark);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 35%, transparent);
 }
 .hero-outline {
-  border: 1px solid #ffffff8a;
+  border: 1px solid rgba(255,255,255,.55);
   border-radius: 8px;
-  background: #173a30a8;
+  background: rgba(41, 0, 156, .35);
   color: white;
   transition: background .2s ease, border-color .2s ease;
 }
-.hero-outline:hover { border-color: white; background: #ffffff20; }
+.hero-outline:hover { border-color: white; background: rgba(41, 0, 156, .55); }
 .hero-note {
   right: max(7.5%, calc((100% - 1180px) / 2));
   bottom: 105px;
   max-width: 320px;
-  border: 1px solid #ffffff3d;
+  border: 1px solid rgba(255,255,255,.25);
   border-radius: 10px;
-  background: #18382ebd;
-  box-shadow: 0 12px 35px #0e241c3d;
+  background: rgba(41, 0, 156, .45);
+  box-shadow: 0 12px 35px color-mix(in srgb, var(--brand) 35%, transparent);
   backdrop-filter: blur(14px);
 }
-.hero-note-mark { background: var(--gold); color: #20342c; }
+.hero-note-mark { background: var(--accent); color: var(--brand-dark); }
 .hero-note strong { font-family: var(--serif); font-size: 19px; }
 .hero-note small { font-size: 11px; line-height: 1.45; }
 .hero-bottom { letter-spacing: 1.2px; }
@@ -256,8 +258,9 @@ body {
   padding: 18px 20px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  box-shadow: 0 20px 50px #26392d16;
+  box-shadow: 0 20px 50px color-mix(in srgb, var(--brand) 12%, transparent);
   transform: translateX(-50%);
+  background: var(--paper-elevated);
 }
 .search-panel label { gap: 8px; padding-right: 17px; }
 .search-panel label > span:first-child {
@@ -268,7 +271,7 @@ body {
 }
 .search-location { border-color: var(--line); }
 .search-type { padding-left: 17px; }
-.search-input-wrap { color: var(--gold-dark); }
+.search-input-wrap { color: var(--accent-dark); }
 .search-panel input,
 .search-panel select {
   min-height: 28px;
@@ -280,9 +283,13 @@ body {
   height: auto;
   padding-inline: 19px;
   border-radius: 8px;
-  background: var(--blue);
+  background: var(--brand);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--brand) 25%, transparent);
 }
-.search-submit:hover { background: var(--blue-dark); }
+.search-submit:hover {
+  background: var(--brand-light);
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--brand) 30%, transparent);
+}
 
 .stats-band {
   max-width: 1160px;
