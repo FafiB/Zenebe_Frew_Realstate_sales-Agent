@@ -966,6 +966,7 @@ h2,
   .contact-section { padding-inline: 6%; }
 }
 @media (max-width: 620px) {
+  html, body, #root, main { overflow-x: hidden; }
   html { scroll-padding-top: 78px; }
   :root:not([data-theme="dark"]) .hero,
   :root[data-theme="dark"] .hero {
