@@ -1073,3 +1073,324 @@ h2,
     transition-duration: .01ms !important;
   }
 }
+
+body,
+button,
+input,
+select,
+textarea {
+  font-size: 16px;
+  line-height: 1.65;
+}
+.site-header nav,
+.site-header nav a,
+.footer-column > a,
+.footer-column > button {
+  font-size: 13px;
+}
+.hero h1,
+h2,
+.section-heading h2,
+.sold-page h1,
+.faq-heading h2,
+.property-title,
+.project-tile-title,
+.guide-card h3,
+.inventory-heading h3,
+.comparison-table-wrap h3 {
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+.hero h1 { line-height: 1.02; }
+.hero-content > p,
+.section-intro,
+.property-description,
+.guide-card p,
+.faq-list details > p,
+.footer-about > p,
+.contact-copy > p:not(.eyebrow) {
+  font-size: 15px;
+  line-height: 1.75;
+}
+.eyebrow,
+.hero-kicker,
+.search-panel label > span:first-child,
+.footer-column h2 {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.property-card {
+  border-radius: 14px;
+  box-shadow: 0 8px 26px color-mix(in srgb, var(--brand) 10%, transparent);
+}
+.property-card:hover {
+  box-shadow: 0 20px 46px color-mix(in srgb, var(--brand) 19%, transparent);
+  transform: translateY(-7px);
+}
+.image-button {
+  isolation: isolate;
+  height: 270px;
+}
+.image-button::after {
+  position: absolute;
+  z-index: 1;
+  inset: 30% 0 0;
+  background: linear-gradient(180deg, transparent, color-mix(in srgb, #160b35 24%, transparent));
+  content: "";
+  pointer-events: none;
+}
+.image-button > .property-card-media {
+  filter: saturate(1.08) contrast(1.03);
+  transition: filter .6s ease, transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.property-card:hover .image-button > .property-card-media {
+  filter: saturate(1.18) contrast(1.05);
+  transform: scale(1.06);
+}
+.status-pill,
+.type-pill,
+.video-pill,
+.save-button { z-index: 2; }
+.status-pill,
+.type-pill {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 11px;
+  font-size: 12px;
+  font-weight: 700;
+  backdrop-filter: blur(12px);
+}
+.status-pill {
+  border-color: #ffffff9e;
+  background: #fffefaed;
+  color: #281184;
+}
+.type-pill {
+  background: #281184ed;
+  color: white;
+}
+.video-pill {
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #ffffff70;
+  border-radius: 7px;
+  background: #24116fe8;
+  box-shadow: 0 6px 20px #140b3566;
+  font-size: 12px;
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+}
+.property-info { padding: 20px 20px 18px; }
+.property-title {
+  font-size: 22px;
+  line-height: 1.3;
+}
+.property-price {
+  max-width: 52%;
+  padding: 8px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.property-location,
+.property-specs,
+.property-card-link,
+.property-down-payment {
+  font-size: 13px;
+}
+.property-description {
+  min-height: 0;
+  margin-top: 12px;
+}
+.property-specs { gap: 9px; }
+.property-specs span { padding: 8px 10px; }
+.project-tile {
+  border-radius: 14px;
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--brand) 20%, transparent);
+}
+.project-tile-media {
+  filter: saturate(1.08) contrast(1.03);
+  transition: filter .65s ease, transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.project-tile:hover .project-tile-media {
+  filter: saturate(1.2) contrast(1.06);
+  transform: scale(1.055);
+}
+.project-tile-shade {
+  background: linear-gradient(0deg, #18084ee8 0%, #21116340 42%, #160b3505 100%);
+}
+.project-tile-label,
+.project-tile-link {
+  font-size: 13px;
+  font-weight: 600;
+}
+.project-tile-title { font-size: 32px; line-height: 1.2; }
+.area-card,
+.area-card-media {
+  transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+}
+.area-card-media { filter: saturate(1.08) contrast(1.03); }
+.area-card:hover .area-card-media {
+  filter: saturate(1.18) contrast(1.05);
+  transform: scale(1.055);
+}
+.guide-card {
+  border-radius: 12px;
+  box-shadow: 0 5px 20px color-mix(in srgb, var(--brand) 6%, transparent);
+}
+.guide-card p { color: var(--ink-soft); }
+.faq-list summary { font-size: 15px; }
+.faq-list details > p { color: var(--ink-soft); }
+#root .mobile-contact-bar {
+  border: 1px solid #8e7ae4;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #25008f, #4820bd);
+  color: #fff;
+  box-shadow: 0 12px 34px #21007955, 0 2px 8px #17004d26;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease, opacity .2s, visibility .2s;
+}
+#root .mobile-contact-bar > svg:first-child {
+  box-sizing: content-box;
+  width: 18px;
+  height: 18px;
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #23134b;
+}
+#root .mobile-contact-bar > svg:last-child { color: var(--accent-light); }
+#root .mobile-contact-bar:hover {
+  background: linear-gradient(115deg, #3211a7, #5933cc);
+  box-shadow: 0 16px 38px #21007966, 0 2px 8px #17004d26;
+  color: white;
+  transform: translateY(-2px);
+}
+.floating-contact .social-circle {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #fff;
+  box-shadow: 0 8px 22px #190c3d35;
+}
+.floating-contact .social-circle:hover {
+  box-shadow: 0 12px 28px #190c3d52;
+  transform: translateY(-3px) scale(1.06);
+}
+:root[lang="am"] .hero h1,
+:root[lang="am"] h2,
+:root[lang="am"] .section-heading h2,
+:root[lang="am"] .sold-page h1,
+:root[lang="am"] .faq-heading h2,
+:root[lang="am"] .property-title,
+:root[lang="am"] .project-tile-title,
+:root[lang="am"] .guide-card h3 {
+  font-family: "Noto Sans Ethiopic", "DM Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+:root[data-theme="dark"] .property-card {
+  box-shadow: 0 8px 28px #0005;
+}
+:root[data-theme="dark"] .property-card:hover {
+  box-shadow: 0 20px 46px #0008;
+}
+:root[data-theme="dark"] .video-pill {
+  border-color: #ffffff4d;
+  background: #2a1b64ed;
+}
+:root[data-theme="dark"] .status-pill {
+  border-color: #ffffff33;
+  background: #22242bed;
+  color: #f3f3f5;
+}
+:root[data-theme="dark"] .type-pill {
+  background: #8065e9ed;
+  color: #fff;
+}
+
+@media (max-width: 620px) {
+  .image-button { height: 240px; }
+  .property-info { padding: 17px 16px 15px; }
+  .property-title { font-size: 20px; }
+  .property-price { font-size: 12px; }
+  .property-description,
+  .section-intro,
+  .guide-card p,
+  .faq-list details > p { font-size: 14px; }
+  #root .mobile-contact-bar {
+    right: 6%;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 6%;
+    min-height: 58px;
+    border-radius: 14px;
+  }
+}
+
+:root:not([data-theme="dark"]) body,
+:root[data-theme="dark"] body {
+  font-size: 16px;
+  line-height: 1.7;
+}
+#root .hero h1,
+#root h2,
+#root .section-heading h2,
+#root .sold-page h1,
+#root .faq-heading h2,
+#root .property-title,
+#root .project-tile-title,
+#root .guide-card h3,
+#root .inventory-heading h3,
+#root .comparison-table-wrap h3 {
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+#root .hero h1 { line-height: 1.02; }
+#root .hero-content > p,
+#root .section-intro,
+#root .property-description,
+#root .guide-card p,
+#root .faq-list details > p,
+#root .footer-about > p,
+#root .contact-copy > p:not(.eyebrow) {
+  font-size: 15px;
+  line-height: 1.75;
+}
+#root .property-title {
+  font-size: 22px;
+  line-height: 1.3;
+}
+#root .property-location,
+#root .property-specs,
+#root .property-card-link,
+#root .property-down-payment { font-size: 13px; }
+:root[lang="am"] #root .hero h1,
+:root[lang="am"] #root h2,
+:root[lang="am"] #root .section-heading h2,
+:root[lang="am"] #root .sold-page h1,
+:root[lang="am"] #root .faq-heading h2,
+:root[lang="am"] #root .property-title,
+:root[lang="am"] #root .project-tile-title,
+:root[lang="am"] #root .guide-card h3 {
+  font-family: "Noto Sans Ethiopic", "DM Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+@media (max-width: 620px) {
+  #root .property-title { font-size: 20px; }
+  #root .property-price { font-size: 12px; }
+  #root .property-description,
+  #root .section-intro,
+  #root .guide-card p,
+  #root .faq-list details > p { font-size: 14px; }
+}
