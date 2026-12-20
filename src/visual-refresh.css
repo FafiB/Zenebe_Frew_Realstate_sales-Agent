@@ -1386,6 +1386,83 @@ h2,
   letter-spacing: 0;
   line-height: 1.5;
 }
+#root .site-footer {
+  border-top: 1px solid var(--line);
+  background: linear-gradient(135deg, #fffefa, #f3f0fa);
+  color: #302b45;
+}
+#root .footer-about .brand-name { color: #27233d; }
+#root .footer-about .brand-mark {
+  background: var(--brand);
+  color: white;
+}
+#root .footer-about > p { color: #555365; }
+#root .footer-tagline { color: #4936a0; font-weight: 700; }
+#root .footer-column h2 { color: #4936a0; }
+#root .footer-column > a,
+#root .footer-column > button,
+#root .footer-column > span,
+#root .footer-bottom { color: #514e5d; }
+#root .footer-column > a:hover,
+#root .footer-column > button:hover,
+#root .footer-bottom a:hover { color: #29009c; }
+#root .footer-bottom { border-color: #29009c24; }
+#root .project-tile-title,
+#root .project-tile-label,
+#root .project-tile-link,
+#root .area-card-copy strong,
+#root .area-card-copy small,
+#root .area-card-copy > span {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-shadow: 0 2px 12px #10072fe0, 0 1px 3px #10072f;
+}
+#root .project-tile-title {
+  font-size: clamp(26px, 2.4vw, 34px);
+  line-height: 1.25;
+}
+#root .project-tile-label,
+#root .area-card-copy small {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+#root .project-tile-link,
+#root .area-card-copy > span {
+  color: #ffe2a6;
+  font-size: 14px;
+  font-weight: 700;
+}
+#root .area-card-copy strong {
+  font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+  font-size: clamp(21px, 2vw, 28px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+#root .project-tile-shade,
+#root .area-card-shade {
+  background: linear-gradient(0deg, #170947f2 0%, #21116388 38%, #160b3510 100%);
+}
+:root[lang="am"] #root .area-card-copy strong,
+:root[lang="am"] #root .project-tile-title {
+  font-family: "Noto Sans Ethiopic", "DM Sans", sans-serif;
+  line-height: 1.5;
+}
+:root[data-theme="dark"] #root .site-footer {
+  border-color: var(--line);
+  background: linear-gradient(135deg, #191625, #21183d);
+  color: var(--ink);
+}
+:root[data-theme="dark"] #root .footer-about .brand-name,
+:root[data-theme="dark"] #root .footer-about > p,
+:root[data-theme="dark"] #root .footer-column > a,
+:root[data-theme="dark"] #root .footer-column > button,
+:root[data-theme="dark"] #root .footer-column > span,
+:root[data-theme="dark"] #root .footer-bottom { color: #e4e0ef; }
+:root[data-theme="dark"] #root .footer-column h2,
+:root[data-theme="dark"] #root .footer-tagline { color: #f0c86e; }
+:root[data-theme="dark"] #root .footer-bottom { border-color: #ffffff24; }
 @media (max-width: 620px) {
   #root .property-title { font-size: 20px; }
   #root .property-price { font-size: 12px; }
