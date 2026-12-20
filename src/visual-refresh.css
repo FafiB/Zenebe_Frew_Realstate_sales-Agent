@@ -1463,6 +1463,112 @@ h2,
 :root[data-theme="dark"] #root .footer-column h2,
 :root[data-theme="dark"] #root .footer-tagline { color: #f0c86e; }
 :root[data-theme="dark"] #root .footer-bottom { border-color: #ffffff24; }
+
+#root .contact-section {
+  border-top: 1px solid #e8e2f5;
+  background:
+    radial-gradient(ellipse at 92% 10%, #e5dcfa 0, transparent 34%),
+    linear-gradient(135deg, #f8f6fc 0%, #f1eef9 52%, #faf8f3 100%);
+  color: #242039;
+}
+#root .contact-section::before {
+  border-color: #5138a31c;
+  box-shadow: 0 0 0 38px #5138a30a, 0 0 0 80px #5138a306;
+}
+#root .contact-copy .eyebrow { color: #684ab4; }
+#root .contact-copy h2,
+#root .contact-copy h2 em { color: #292044; }
+#root .contact-copy h2 em {
+  text-decoration: underline;
+  text-decoration-color: #d3aa5b;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
+}
+#root .contact-copy > p:not(.eyebrow) { color: #555168; }
+#root .contact-primary-action {
+  border-color: #4933a3;
+  background: linear-gradient(120deg, #34148f, #543db3);
+  color: white;
+  box-shadow: 0 9px 24px #32118f2e;
+}
+#root .contact-primary-action:hover {
+  background: linear-gradient(120deg, #4523aa, #634ac8);
+  box-shadow: 0 13px 30px #32118f40;
+}
+#root .contact-action-icon {
+  background: #f0c86e;
+  color: #292044;
+}
+#root .contact-primary-action small,
+#root .contact-primary-action > svg { color: #f5d992; }
+#root .contact-section .contact-copy .contact-primary-action,
+#root .contact-section .contact-copy .contact-primary-action > span:nth-child(2) strong { color: white; }
+#root .contact-section .contact-copy .contact-primary-action > span:nth-child(2) small { color: #f5d992; }
+#root .contact-section .contact-copy .contact-primary-action > svg { color: #f5d992; }
+#root .contact-card {
+  border: 1px solid #e3dcf1;
+  background: #fffefa;
+  color: #29253f;
+  box-shadow: 0 18px 48px #30205d1a, 0 2px 8px #30205d0c;
+  backdrop-filter: none;
+}
+#root .contact-card::after {
+  border-color: #563db31c;
+  box-shadow: 0 0 0 18px #563db30a, 0 0 0 38px #563db306;
+}
+#root .contact-card-heading { border-color: #e7e1ef; }
+#root .contact-card-icon {
+  border-color: #e5def2;
+  background: #f1edfa;
+  color: #5138a3;
+}
+#root .contact-card-heading strong { color: #292044; }
+#root .contact-card-heading small { color: #6b6879; font-size: 12px; }
+#root .contact-channel {
+  border-color: #ebe6f3;
+  background: #f8f6fc;
+}
+#root .contact-channel:hover {
+  border-color: #b7a9de;
+  background: #f0ebfb;
+}
+#root .contact-channel strong { color: #30254f; font-size: 13px; }
+#root .contact-channel small { color: #656174; font-size: 11px; }
+#root .contact-channel > svg { color: #6249a9; }
+#root .contact-card-note { border-color: #e7e1ef; color: #56438c; font-size: 12px; }
+#root .contact-card-note span { color: #b18437; }
+:root[data-theme="dark"] #root .contact-section {
+  border-color: #39304f;
+  background:
+    radial-gradient(ellipse at 92% 10%, #392c57 0, transparent 35%),
+    linear-gradient(135deg, #211c30, #1a1b24 55%, #25222e);
+  color: #f3f0fa;
+}
+:root[data-theme="dark"] #root .contact-section::before {
+  border-color: #d2c2ff20;
+  box-shadow: 0 0 0 38px #d2c2ff0a, 0 0 0 80px #d2c2ff06;
+}
+:root[data-theme="dark"] #root .contact-copy .eyebrow { color: #d3c1ff; }
+:root[data-theme="dark"] #root .contact-copy h2,
+:root[data-theme="dark"] #root .contact-copy h2 em { color: #fff; }
+:root[data-theme="dark"] #root .contact-copy > p:not(.eyebrow) { color: #d1ccdc; }
+:root[data-theme="dark"] #root .contact-card {
+  border-color: #403751;
+  background: #211e2b;
+  color: #f3f0fa;
+  box-shadow: 0 18px 48px #0005;
+}
+:root[data-theme="dark"] #root .contact-card-heading { border-color: #403751; }
+:root[data-theme="dark"] #root .contact-card-heading strong { color: #fff; }
+:root[data-theme="dark"] #root .contact-card-heading small,
+:root[data-theme="dark"] #root .contact-channel small { color: #c4bfd0; }
+:root[data-theme="dark"] #root .contact-channel {
+  border-color: #403751;
+  background: #292536;
+}
+:root[data-theme="dark"] #root .contact-channel:hover { background: #342d45; }
+:root[data-theme="dark"] #root .contact-channel strong { color: #fff; }
+:root[data-theme="dark"] #root .contact-card-note { border-color: #403751; color: #dbcaff; }
 @media (max-width: 620px) {
   #root .property-title { font-size: 20px; }
   #root .property-price { font-size: 12px; }
